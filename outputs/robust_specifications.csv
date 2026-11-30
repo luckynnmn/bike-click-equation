@@ -1,0 +1,6 @@
+specification,coefficients,clicks_per_coef,val_rmse,val_auc,cv_auc,cv_sd,grouped_cv_auc
+M1 Targeting only,6,158.3,0.3271,0.569,0.584,0.006,0.583
+"M2 + Device, Age (simple model)",14,67.9,0.3265,0.601,0.6,0.015,0.605
+M3 + Format,15,63.3,0.3261,0.607,0.61,0.015,0.613
+"M4 + Gender, Brand, Purchasing power",23,41.3,0.3257,0.619,0.631,0.016,0.633
+M5 + Ad group (full model),46,20.7,0.3247,0.631,0.636,0.019,0.64

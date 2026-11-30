@@ -1,0 +1,3 @@
+threshold,ads_flagged,accuracy,precision,recall
+0.5,0%,0.877,0.0,0.0
+0.123,53%,0.516,0.157,0.668

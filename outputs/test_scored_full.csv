@@ -1,0 +1,263 @@
+Group,Format,Device Type,Gender,Targeting Category,Brand Mentions,Purchasing Power Level,Age,predicted_click_score,priority_rank
+Bike Kids,Graphic,Desktop,Male,Target queries,Not specified,Other,25-34,0.30000982687989164,1
+Bike Kids,Text,Mobile,Male,Target queries,Not specified,Other,45-54,0.2903566295569157,2
+Bike Kids,Text,Mobile,Male,Target queries,Not specified,Other,45-54,0.2903566295569157,3
+Bike Kids,Graphic,Desktop,Male,Target queries,No mention of your brand,Other,Over 55,0.2837997515009413,4
+Bike Kids,Text,Mobile,Male,Target queries,No mention of your brand,Other,Over 55,0.26665885136736045,5
+Bike Kids,Text,Mobile,Female,Target queries,Not specified,Other,25-34,0.25940836070330653,6
+Bike Kids,Text,Mobile,Female,Target queries,Not specified,Other,25-34,0.25940836070330653,7
+Bike Kids,Text,Mobile,Female,Target queries,Not specified,Other,Over 55,0.24586271866596923,8
+Bike Kids,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,35-44,0.236743369311938,9
+Bike Angarsk,Graphic,Desktop,Male,Target queries,No mention of your brand,Other,25-34,0.22917697017652494,10
+Bike Angarsk,Text,Mobile,Male,Target queries,Not specified,Other,35-44,0.22438897130112168,11
+Bike Angarsk,Text,Mobile,Male,Target queries,Not specified,Other,35-44,0.22438897130112168,12
+Bike +for years/year,Graphic,Desktop,Male,Target queries,Not specified,Other,45-54,0.22402829115743664,13
+Bike Bratsk,Graphic,Desktop,Male,Target queries,Not specified,Other,45-54,0.22323301076304145,14
+Bike Angarsk,Text,Mobile,Male,Target queries,No mention of your brand,Other,35-44,0.22172453795950858,15
+Bike Angarsk,Text,Mobile,Male,Target queries,No mention of your brand,Other,35-44,0.22172453795950858,16
+Bike Angarsk,Text,Mobile,Male,Target queries,No mention of your brand,Other,35-44,0.22172453795950858,17
+Bike Bratsk,Graphic,Desktop,Male,Target queries,No mention of your brand,Other,45-54,0.22056857742142835,18
+Bike Angarsk,Text,Mobile,Male,Target queries,No mention of your brand,Other,45-54,0.21952377285354896,19
+Bike Angarsk,Text,Mobile,Male,Target queries,No mention of your brand,Other,45-54,0.21952377285354896,20
+Bike Angarsk,Text,Mobile,Male,Target queries,Not specified,Other,25-34,0.2147005033845572,21
+Bike Angarsk,Text,Mobile,Male,Target queries,No mention of your brand,Other,25-34,0.2120360700429441,22
+Bike Angarsk,Text,Mobile,Male,Target queries,No mention of your brand,Other,25-34,0.2120360700429441,23
+Bike Angarsk,Text,Mobile,Male,Target queries,No mention of your brand,Other,25-34,0.2120360700429441,24
+Bike Bratsk,Text,Mobile,Male,Target queries,Not specified,Other,35-44,0.2082928757354202,25
+Bike Bratsk,Text,Mobile,Male,Target queries,No mention of your brand,Other,35-44,0.20562844239380712,26
+Bike Bratsk,Text,Mobile,Male,Target queries,No mention of your brand,Other,35-44,0.20562844239380712,27
+Bike Bratsk,Text,Mobile,Male,Target queries,No mention of your brand,Other,35-44,0.20562844239380712,28
+Bike Stinger,Graphic,Desktop,Male,Target queries,No mention of your brand,Other,25-34,0.20534712985763198,29
+Bike Stinger,Graphic,Desktop,Male,Target queries,No mention of your brand,Other,25-34,0.20534712985763198,30
+Bike Kids,Graphic,Desktop,Female,Target queries,Not specified,Other,Under 18,0.20091657301278087,31
+Bike Irkutsk,Graphic,Desktop,Male,Target queries,Not specified,Other,45-54,0.19888394273772753,32
+Bike Bratsk,Text,Mobile,Male,Target queries,Not specified,Other,25-34,0.1986044078188558,33
+Bike Bratsk,Text,Mobile,Male,Target queries,Not specified,Other,25-34,0.1986044078188558,34
+Bike Angarsk,Text,Mobile,Female,Target queries,No mention of your brand,Other,35-44,0.19826397191650424,35
+Bike Bratsk,Text,Mobile,Male,Target queries,No mention of your brand,Other,25-34,0.1959399744772427,36
+Bike Kids,Text,Mobile,Male,Queries mentioning competitors,Not specified,Other,Over 55,0.19554173729161178,37
+Bike Teen,Graphic,Desktop,Male,Target queries,Not specified,Other,35-44,0.19150564802752584,38
+Bike Irkutsk,Graphic,Desktop,Male,Target queries,Not specified,Other,25-34,0.19139623992712268,39
+Bike Teen,Graphic,Desktop,Male,Target queries,No mention of your brand,Other,35-44,0.18884121468591275,40
+Bike Irkutsk,Graphic,Desktop,Male,Target queries,No mention of your brand,Other,25-34,0.1887318065855096,41
+Bike Angarsk,Text,Mobile,Female,Target queries,No mention of your brand,Other,25-34,0.18857550399993983,42
+Bike Stinger,Text,Mobile,Male,Target queries,No mention of your brand,Other,25-34,0.18820622972405118,43
+Bike Bratsk,Text,Mobile,Male,Target queries,Not specified,Other,Over 55,0.18505876578151848,44
+Bike Irkutsk,Text,Mobile,Male,Target queries,Not specified,Other,35-44,0.18394380771010632,45
+Bike Irkutsk,Text,Mobile,Male,Target queries,Not specified,Other,35-44,0.18394380771010632,46
+Bike Irkutsk,Text,Mobile,Male,Target queries,Not specified,Other,35-44,0.18394380771010632,47
+Bike +for years/year,Text,Mobile,Female,Target queries,Not specified,Other,45-54,0.1834268249808515,48
+Bike Bratsk,Text,Mobile,Female,Target queries,No mention of your brand,Other,35-44,0.18216787635080284,49
+Bike Irkutsk,Text,Mobile,Male,Target queries,Not specified,Other,45-54,0.1817430426041467,50
+Bike Stels,Graphic,Desktop,Male,Target queries,Not specified,Other,35-44,0.1794094619836578,51
+Bike Stels,Graphic,Desktop,Male,Target queries,Not specified,Other,35-44,0.1794094619836578,52
+Bike Stels,Graphic,Desktop,Male,Target queries,Not specified,Other,35-44,0.1794094619836578,53
+Bike Buy,Graphic,Desktop,Male,Target queries,No mention of your brand,Other,45-54,0.17759999751947697,54
+Bike Stels,Graphic,Desktop,Male,Target queries,Not specified,Other,45-54,0.1772086968776982,55
+Bike Stels,Graphic,Desktop,Male,Target queries,No mention of your brand,Other,35-44,0.1767450286420447,56
+Bike Shop,Text,Mobile,Male,Target queries,Not specified,Other,35-44,0.17613304895084816,57
+Bike Shop,Text,Mobile,Male,Target queries,Not specified,Other,35-44,0.17613304895084816,58
+Bike +for years/year,Text,Mobile,Female,Target queries,Not specified,Other,25-34,0.17593912217024665,59
+Bike Bratsk,Text,Mobile,Female,Target queries,Not specified,Other,25-34,0.17514384177585146,60
+Bike Angarsk,Text,Mobile,Female,Target queries,No mention of your brand,Other,Over 55,0.1750298619626025,61
+Bike Irkutsk,Graphic,Desktop,Female,Target queries,No mention of your brand,Other,35-44,0.17495970845906972,62
+Bike Irkutsk,Graphic,Desktop,Male,Target queries,Not specified,Other,18-24,0.17465363231081366,63
+Bike Teen,Text,Mobile,Male,Target queries,Not specified,Other,35-44,0.17436474789394504,64
+Bike Irkutsk,Text,Mobile,Male,Target queries,Not specified,Other,25-34,0.17425533979354185,65
+Bike Angarsk,Text,Mobile,Male,Target queries,No mention of your brand,6-10%,35-44,0.17414373269118447,66
+Bike Shop,Text,Mobile,Male,Target queries,Not specified,Other,45-54,0.17393228384488857,67
+Bike Teen,Text,Mobile,Male,Target queries,No mention of your brand,Other,35-44,0.17170031455233195,68
+Bike Shop,Text,Mobile,Male,Target queries,No mention of your brand,Other,45-54,0.17126785050327548,69
+Bike Buy,Graphic,Desktop,Male,Target queries,No mention of your brand,Other,25-34,0.17011229470887212,70
+Bike Buy,Graphic,Desktop,Male,Target queries,No mention of your brand,Other,25-34,0.17011229470887212,71
+Bike Irkutsk,Graphic,Desktop,Female,Target queries,Not specified,Other,25-34,0.16793567388411837,72
+Bike Mountain,Graphic,Desktop,Male,Target queries,No mention of your brand,Other,35-44,0.16704906994815155,73
+Bike Shop,Graphic,Desktop,Male,Target queries,Not specified,Other,18-24,0.16684287355155553,74
+Bike Buy,Text,Mobile,Male,Target queries,Not specified,Other,35-44,0.16532429583346886,75
+Bike Buy,Text,Mobile,Male,Target queries,Not specified,Other,35-44,0.16532429583346886,76
+Bike Buy,Text,Mobile,Male,Target queries,Not specified,Other,35-44,0.16532429583346886,77
+Bike Stinger,Text,Mobile,Female,Target queries,No mention of your brand,Other,25-34,0.16474566368104687,78
+Bike Teen,Text,Mobile,Male,Target queries,Not specified,Other,25-34,0.16467627997738057,79
+Bike Teen,Text,Mobile,Male,Target queries,Not specified,Other,25-34,0.16467627997738057,80
+Bike Buy,Text,Tablet,Male,Target queries,No mention of your brand,Other,35-44,0.16391765938127723,81
+Bike Shop,Text,Mobile,Male,Target queries,No mention of your brand,Other,25-34,0.16378014769267063,82
+Bike Buy,Text,Mobile,Male,Target queries,No mention of your brand,Other,35-44,0.16265986249185577,83
+Bike Buy,Text,Mobile,Male,Target queries,No mention of your brand,Other,35-44,0.16265986249185577,84
+Bike Stinger,Graphic,Desktop,Male,Narrow queries,No mention of your brand,Other,35-44,0.16188600576487225,85
+Bike Irkutsk,Text,Mobile,Male,Target queries,Not specified,Other,Over 55,0.16070969775620456,86
+Bike Irkutsk,Text,Mobile,Female,Target queries,Not specified,Other,35-44,0.16048324166710198,87
+Bike Buy,Text,Mobile,Male,Target queries,No mention of your brand,Other,45-54,0.16045909738589614,88
+Bike Shop,Graphic,Desktop,Female,Target queries,Not specified,Other,25-34,0.16012491512486024,89
+Bike Buy / Price,Text,Desktop,Male,Broad queries,Not specified,Other,35-44,0.15988851348598032,90
+Bike Buy,Graphic,Desktop,Male,Target queries,Not specified,Other,Over 55,0.15923108601314792,91
+Bike Angarsk,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,25-34,0.15888647803361994,92
+Bike Angarsk,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,25-34,0.15888647803361994,93
+Bike Irkutsk,Text,Mobile,Male,Target queries,Not specified,Other,18-24,0.15751273217723283,94
+Bike Irkutsk,Text,Mobile,Male,Target queries,Not specified,Other,18-24,0.15751273217723283,95
+Bike Stels,Text,Mobile,Male,Target queries,No mention of your brand,Other,45-54,0.15740336340250427,96
+Bike Buy,Graphic,Desktop,Male,Target queries,Not specified,Other,18-24,0.1560341204341762,97
+Bike Stels,Graphic,Desktop,Female,Target queries,Not specified,Other,45-54,0.15374813083469388,98
+Bike Buy,Text,Mobile,Male,Target queries,No mention of your brand,Other,25-34,0.1529713945752913,99
+Bike Buy,Text,Mobile,Male,Target queries,No mention of your brand,Other,25-34,0.1529713945752913,100
+Bike Shop,Text,Mobile,Male,Target queries,Not specified,Other,Over 55,0.15289893899694643,101
+Bike Stels,Text,Mobile,Male,Target queries,Not specified,Other,25-34,0.15258009393351252,102
+Bike Stels,Text,Mobile,Male,Target queries,Not specified,Other,25-34,0.15258009393351252,103
+Bike Irkutsk,Text,Mobile,Female,Target queries,Not specified,Other,25-34,0.15079477375053757,104
+Bike Shop,Text,Mobile,Male,Target queries,No mention of your brand,Other,Over 55,0.15023450565533333,105
+Bike Stels,Text,Mobile,Male,Target queries,No mention of your brand,Other,25-34,0.14991566059189942,106
+Bike Stels,Text,Mobile,Male,Target queries,No mention of your brand,Other,25-34,0.14991566059189942,107
+Bike Teen,Text,Mobile,Male,Target queries,No mention of your brand,Other,Not specified,0.14831402187707757,108
+Bike Teen,Text,Mobile,Female,Target queries,No mention of your brand,Other,35-44,0.1482397485093276,109
+Bike Catalog,Text,Mobile,Male,Target queries,Not specified,Other,35-44,0.14692575806400293,110
+Bike Stels,Graphic,Desktop,Female,Target queries,Not specified,Other,25-34,0.14626042802408903,111
+Bike Angarsk,Text,Mobile,Female,Narrow queries,No mention of your brand,Other,35-44,0.14511437990718007,112
+Bike GEO,Text,Mobile,Male,Target queries,Not specified,Other,35-44,0.14499276094105074,113
+Bike Stinger,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,35-44,0.14474510563129145,114
+Bike Catalog,Text,Mobile,Male,Target queries,Not specified,Other,45-54,0.1447249929580433,115
+Bike Online,Graphic,Desktop,Male,Target queries,Not specified,Other,25-34,0.14455268094601045,116
+Bike +for years/year,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,25-34,0.14358566286231372,117
+Bike Shop,Text,Mobile,Female,Target queries,Not specified,Other,25-34,0.1429840149912794,118
+Bike Teen,Text,Mobile,Female,Target queries,Not specified,Other,25-34,0.1412157139343763,119
+Bike Teen,Text,Mobile,Female,Target queries,Not specified,Other,25-34,0.1412157139343763,120
+Bike Teen,Text,Mobile,Female,Target queries,Not specified,Other,25-34,0.1412157139343763,121
+Bike Teen,Text,Mobile,Female,Target queries,Not specified,Other,25-34,0.1412157139343763,122
+Bike Catalog,Graphic,Desktop,Male,Target queries,Not specified,Other,Over 55,0.140832548243682,123
+Bike Angarsk,Text,Mobile,Not specified,Target queries,Not specified,Other,Not specified,0.14005679116211636,124
+Bike Buy,Text,Mobile,Female,Target queries,Not specified,Other,45-54,0.13966296468450495,125
+Bike Buy,Text,Mobile,Male,Target queries,No mention of your brand,Other,Not specified,0.13927356981660138,126
+Bike Buy,Text,Mobile,Female,Target queries,No mention of your brand,Other,35-44,0.13919929644885143,127
+Bike Buy,Text,Mobile,Female,Target queries,No mention of your brand,Other,35-44,0.13919929644885143,128
+Bike Angarsk,Text,Mobile,Male,Target queries,Not specified,Other,Under 18,0.13906781556045075,129
+Bike Buy,Text,Mobile,Male,Target queries,Not specified,Other,18-24,0.13889322030059537,130
+Bike Buy,Text,Mobile,Male,Target queries,Not specified,Other,18-24,0.13889322030059537,131
+Bike Stels,Text,Mobile,Female,Target queries,Not specified,Other,35-44,0.13880799580707265,132
+Bike Irkutsk,Text,Mobile,Female,Target queries,Not specified,Other,Over 55,0.13724913171320025,133
+Bike Catalog,Text,Mobile,Male,Target queries,Not specified,Other,25-34,0.13723729014743846,134
+Bike Buy,Text,Mobile,Female,Target queries,No mention of your brand,Other,45-54,0.13699853134289186,135
+Bike Stels,Text,Mobile,Female,Target queries,No mention of your brand,Other,35-44,0.13614356246545956,136
+Bike Stels,Text,Mobile,Female,Target queries,No mention of your brand,Other,35-44,0.13614356246545956,137
+Bike Stels,Text,Mobile,Female,Target queries,No mention of your brand,Other,35-44,0.13614356246545956,138
+Bike Stels,Text,Mobile,Female,Target queries,No mention of your brand,Other,35-44,0.13614356246545956,139
+Bike Large,Graphic,Desktop,Male,Target queries,Not specified,Other,18-24,0.13580494048746475,140
+Bike Irkutsk,Graphic,Desktop,Male,Narrow queries,No mention of your brand,Other,25-34,0.1355822145761854,141
+Bike Stinger,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,25-34,0.135056637714727,142
+Bike Stinger,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,25-34,0.135056637714727,143
+Bike Teen,Graphic,Desktop,Male,Target queries,Not specified,6-10%,25-34,0.1342363748426373,144
+Bike Irkutsk,Text,Mobile,Female,Target queries,Not specified,Other,18-24,0.13405216613422852,145
+Bike Stels,Text,Mobile,Male,Target queries,No mention of your brand,Other,18-24,0.1331730529755904,146
+Bike Stels,Graphic,Desktop,Female,Target queries,Not specified,Other,Over 55,0.13271478598675174,147
+Bike For Girls,Graphic,Desktop,Female,Narrow queries,No mention of your brand,Other,35-44,0.13257933095246796,148
+Bike Stels,Graphic,Desktop,Male,Target queries,Not specified,6-10%,35-44,0.1318286567153337,149
+Bike Buy,Graphic,Desktop,Male,Target queries,No mention of your brand,6-10%,45-54,0.13001919225115288,150
+Bike Women’s,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,45-54,0.12945492959279498,151
+Bike Shop,Text,Mobile,Male,Target queries,Not specified,6-10%,35-44,0.12855224368252408,152
+Bike Teen,Text,Mobile,Female,Target queries,Not specified,Other,Over 55,0.12767007189703897,153
+Bike Shop,Text,Mobile,Female,Target queries,Not specified,Other,18-24,0.1262414073749704,154
+Bike Shop,Graphic,Desktop,Male,Target queries,With competitor brand mentions,Other,35-44,0.12576009038335423,155
+Bike Teen,Text,Mobile,Male,Target queries,Not specified,6-10%,45-54,0.12458317751966132,156
+Bike Buy,Graphic,Desktop,Male,Narrow queries,No mention of your brand,Other,45-54,0.1244504055101528,157
+Bike +for years/year,Graphic,Desktop,Female,Narrow queries,No mention of your brand,Other,Over 55,0.12372035491555289,158
+Bike Stels,Graphic,Desktop,Male,Narrow queries,No mention of your brand,Other,35-44,0.12359543663272052,159
+Bike Catalog,Text,Mobile,Female,Target queries,Not specified,Other,35-44,0.12346519202099861,160
+Bike Catalog,Text,Mobile,Female,Target queries,Not specified,Other,35-44,0.12346519202099861,161
+Bike Tricycle,Text,Mobile,Male,Target queries,No mention of your brand,Other,35-44,0.12278707265442004,162
+Bike Stels,Graphic,Desktop,Male,Narrow queries,No mention of your brand,Other,45-54,0.12139467152676092,163
+Bike Stinger,Text,Mobile,Female,Narrow queries,No mention of your brand,Other,35-44,0.12128453958828714,164
+Bike Tricycle,Text,Mobile,Male,Target queries,No mention of your brand,Other,45-54,0.12058630754846042,165
+Bike Catalog,Text,Mobile,Male,Target queries,Not specified,Other,18-24,0.12049468253112944,166
+Bike Shop,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,35-44,0.12031902359991091,167
+Bike Tricycle,Graphic,Desktop,Female,Target queries,Not specified,Other,45-54,0.11693107498065003,168
+Bike Angarsk,Text,Mobile,Female,Target queries,Not specified,Other,Under 18,0.11560724951744644,169
+Bike Buy,Text,Mobile,Male,Target queries,No mention of your brand,6-10%,35-44,0.11507905722353165,170
+Bike Stels,Graphic,Desktop,Male,Narrow queries,No mention of your brand,Other,25-34,0.11390696871615608,171
+Bike Stels,Graphic,Desktop,Male,Narrow queries,No mention of your brand,Other,25-34,0.11390696871615608,172
+Bike Catalog,Text,Mobile,Female,Target queries,Not specified,Other,25-34,0.11377672410443417,173
+Bike Angarsk,Text,Mobile,Female,Target queries,No mention of your brand,Other,Under 18,0.11294281617583335,174
+Bike Large,Graphic,Desktop,Male,Target queries,Not specified,6-10%,45-54,0.11245444564605453,175
+Bike Stels,Text,Mobile,Male,Target queries,No mention of your brand,6-10%,35-44,0.11202332324013978,176
+Bike +for years/year,Text,Mobile,Female,Queries mentioning competitors,Not specified,Other,35-44,0.11184604266944934,177
+Bike Shop,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,25-34,0.11063055568334647,178
+Bike Irkutsk,Graphic,Desktop,Female,Target queries,With competitor brand mentions,Other,35-44,0.11011028309960803,179
+Bike Buy,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,35-44,0.10951027048253158,180
+Bike Buy,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,35-44,0.10951027048253158,181
+Bike Buy,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,35-44,0.10951027048253158,182
+Bike Buy,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,35-44,0.10951027048253158,183
+Bike Buy,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,35-44,0.10951027048253158,184
+Bike Shop,Graphic,Desktop,Not specified,Target queries,Not specified,Other,Not specified,0.10894176894542369,185
+Bike Shop,Graphic,Desktop,Male,Target queries,Not specified,Other,Under 18,0.10795279334375808,186
+Bike Bratsk,Text,Mobile,Female,Target queries,With competitor brand mentions,Other,25-34,0.1076299830747767,187
+Bike Stels,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,35-44,0.1064545364991397,188
+Bike Buy / Price,Text,Mobile,Male,Target queries,No mention of your brand,2-5%,25-34,0.10559919462052936,189
+Bike Buy,Graphic,Desktop,Male,Narrow queries,No mention of your brand,Other,Over 55,0.10341706066221065,190
+Bike Teen,Text,Mobile,Female,Target queries,Not specified,6-10%,35-44,0.1033233765826166,191
+Bike Women’s,Text,Mobile,Not specified,Target queries,Not specified,Other,Not specified,0.10313753991068653,192
+Bike Tricycle,Text,Mobile,Female,Target queries,Not specified,Other,35-44,0.1019909399530288,193
+Bike Buy,Text,Mobile,Male,Target queries,No mention of your brand,2-5%,45-54,0.10033351911786671,194
+Bike Buy,Graphic,Desktop,Male,Narrow queries,No mention of your brand,Other,18-24,0.10022009508323891,195
+Bike Buy / Price,Text,Mobile,Female,Narrow queries,No mention of your brand,Other,35-44,0.09880308275279476,196
+Bike Large,Text,Mobile,Female,Target queries,Not specified,Other,Over 55,0.09840043988985134,197
+Bike Large,Text,Mobile,Female,Target queries,Not specified,Other,Over 55,0.09840043988985134,198
+Bike Buy / Price,Text,Mobile,Female,Narrow queries,No mention of your brand,Other,45-54,0.09660231764683516,199
+Bike Teen,Text,Mobile,Female,Narrow queries,No mention of your brand,Other,35-44,0.09509015650000344,200
+Bike Teen,Text,Mobile,Female,Narrow queries,No mention of your brand,Other,35-44,0.09509015650000344,201
+Bike Buy / Price,Text,Tablet,Not specified,Target queries,Not specified,Other,Not specified,0.09500329089715252,202
+Bike Buy / Price,Text,Mobile,Female,Target queries,No mention of your brand,6-10%,25-34,0.09468340157723039,203
+Bike Irkutsk,Graphic,Mobile,Female,Target queries,Not specified,Other,45-54,0.09288858545627071,204
+Bike Buy / Price,Text,Mobile,Male,Target queries,Not specified,Other,Under 18,0.09275651840606543,205
+Bike Irkutsk,Text,Mobile,Male,Alternative queries,With competitor brand mentions,Other,45-54,0.09161850960592989,206
+Bike Stels,Text,Mobile,Female,Target queries,Not specified,6-10%,35-44,0.09122719053874856,207
+Bike Shop,Text,Mobile,Male,Target queries,Not specified,Other,Under 18,0.09081189321017727,208
+Bike Shop,Text,Mobile,Male,Target queries,Not specified,Other,Under 18,0.09081189321017727,209
+Bike Buy / Price,Text,Tablet,Female,Narrow queries,No mention of your brand,Other,25-34,0.0903724117256518,210
+Bike Buy / Price,Text,Mobile,Female,Narrow queries,No mention of your brand,Other,25-34,0.08911461483623032,211
+Bike Shop,Text,Mobile,Male,Target queries,No mention of your brand,Other,Under 18,0.08814745986856418,212
+Bike Irkutsk,Text,Mobile,Male,Queries mentioning competitors,Not specified,Other,Over 55,0.08692815033884281,213
+Bike Buy,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,Over 55,0.08627616052862982,214
+Bike Buy,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,Over 55,0.08627616052862982,215
+Bike Buy,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,Not specified,0.08612397780727722,216
+Bike Buy,Text,Mobile,Female,Narrow queries,No mention of your brand,Other,35-44,0.08604970443952727,217
+Bike Buy,Text,Mobile,Female,Narrow queries,No mention of your brand,Other,35-44,0.08604970443952727,218
+Bike Buy,Text,Mobile,Female,Narrow queries,No mention of your brand,Other,35-44,0.08604970443952727,219
+Bike Buy,Text,Mobile,Female,Narrow queries,No mention of your brand,Other,35-44,0.08604970443952727,220
+Bike Shop,Text,Mobile,Female,Target queries,With competitor brand mentions,Other,35-44,0.08515862420676909,221
+Bike Buy / Price,Text,Mobile,Male,Target queries,With competitor brand mentions,Other,18-24,0.08413273991278808,222
+Bike Buy,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,18-24,0.0830791949496581,223
+Bike Shop,Graphic,Desktop,Male,Not specified,Not specified,Other,45-54,0.08248765509689712,224
+Bike Teen,Text,Mobile,Female,Target queries,Not specified,2-5%,25-34,0.08109013566634682,225
+Bike Buy,Text,Mobile,Not specified,Target queries,Not specified,Other,Not specified,0.08099211569446355,226
+Bike GEO,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,25-34,0.07949026767354903,227
+Bike Stels,Text,Tablet,Not specified,Target queries,Not specified,Other,Not specified,0.07919417860049315,228
+Bike Irkutsk,Text,Mobile,Female,Narrow queries,No mention of your brand,Other,18-24,0.07823814078329125,229
+Bike Folding,Text,Mobile,Male,Narrow queries,No mention of your brand,2-5%,45-54,0.07662916718325001,230
+Bike Buy,Text,Mobile,Male,Alternative queries,With competitor brand mentions,Other,35-44,0.07519976283525202,231
+Bike Shop,Graphic,Desktop,Male,Target queries,Not specified,1%,35-44,0.07388745521154023,232
+Bike Mountain,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,Over 55,0.07352446785134481,233
+Bike Stels,Text,Mobile,Female,Narrow queries,No mention of your brand,Other,25-34,0.07330550253957095,234
+Bike Irkutsk,Text,Mobile,Male,Not specified,Not specified,Other,45-54,0.07315751372257442,235
+Bike Buy / Price,Text,Mobile,Female,Narrow queries,No mention of your brand,Other,18-24,0.07237200721992128,236
+Bike Mountain,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,18-24,0.07032750227237308,237
+Bike Buy / Price,Text,Mobile,Male,Not specified,Not specified,Other,45-54,0.06729138015920447,238
+Bike Irkutsk,Text,Mobile,Female,Target queries,With competitor brand mentions,Other,18-24,0.06653830743315374,239
+Bike Buy,Text,Mobile,Female,Narrow queries,No mention of your brand,Other,Over 55,0.06281559448562551,240
+Bike Buy,Text,Mobile,Male,Narrow queries,No mention of your brand,6-10%,35-44,0.061929465214207474,241
+Bike Irkutsk,Text,Mobile,Male,Target queries,No mention of your brand,1%,35-44,0.06189288049560446,242
+Bike Irkutsk,Graphic,Mobile,Male,Narrow queries,No mention of your brand,Other,45-54,0.06053512614833775,243
+Bike Tricycle,Text,Mobile,Male,Narrow queries,No mention of your brand,Other,25-34,0.05994901272853142,244
+Bike Catalog,Text,Mobile,Female,Target queries,Not specified,2-5%,25-34,0.05365114583640472,245
+Bike Tricycle,Text,Mobile,Female,Narrow queries,No mention of your brand,Other,35-44,0.04617691460209155,246
+Bike GEO,Text,Mobile,Male,Broad queries,Not specified,Other,35-44,0.044268809041842196,247
+Bike Novatrack,Graphic,Desktop,Female,Not specified,Not specified,Other,Over 55,0.039893496879230966,248
+Bike Online,Text,Mobile,Female,Queries mentioning competitors,Not specified,Other,45-54,0.0376573701626684,249
+Bike Stels,Text,Mobile,Male,Narrow queries,No mention of your brand,2-5%,25-34,0.036640490314545804,250
+Bike Teen,Text,Mobile,Female,Not specified,Not specified,Other,25-34,0.032630185052803996,251
+Bike For Girls,Text,Tablet,Female,Narrow queries,No mention of your brand,Other,Under 18,0.031375071967637724,252
+Bike Online,Text,Mobile,Female,Target queries,Not specified,2-5%,18-24,0.02708302888508682,253
+Bike Stels,Text,Mobile,Female,Not specified,Not specified,Other,25-34,0.020533999008935946,254
+Bike Teen,Text,Mobile,Female,Narrow queries,No mention of your brand,Other,Under 18,0.009769000759332533,255
+Bike Teen,Text,Mobile,Female,Narrow queries,No mention of your brand,Other,Under 18,0.009769000759332533,256
+Bike Shop,Graphic,Tablet,Female,Target queries,Not specified,Other,Under 18,0.003215232951722753,257
+Bike Shop,Graphic,Mobile,Male,Not specified,Not specified,Other,35-44,0.002153628964404214,258
+Bike Folding,Text,Mobile,Not specified,Narrow queries,No mention of your brand,Other,Under 18,-0.007311532647182803,259
+Bike Buy,Graphic,Mobile,Male,Not specified,Not specified,Other,25-34,-0.01834359206953956,260
+Bike Teen,Graphic,Tablet,Female,Not specified,Not specified,Other,35-44,-0.021817441246081766,261
+Bike Buy,Graphic,Mobile,Male,Not specified,Not specified,Other,18-24,-0.0350861996858486,262

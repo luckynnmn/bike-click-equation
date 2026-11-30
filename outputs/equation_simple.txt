@@ -1,0 +1,40 @@
+CLICK EQUATION (simple model)  -  Linear Probability Model, Normal Equation
+==============================================================================
+P(click) = intercept + sum of the adjustments that apply to the ad
+
+Baseline ad  ->  Targeting Category: Target queries, Device Type: Desktop, Age: 35-44
+Intercept     =   17.70%   (predicted click chance of the baseline ad)
+
+Targeting Category
+   Narrow queries                      -5.14 pts *  n=1610
+   Queries mentioning competitors      -7.14 pts *  n=301
+   Alternative queries                 -7.79 pts *  n=261
+   Broad queries                       -8.97 pts *  n=195
+   Not specified                      -11.95 pts *  n=816
+   Related queries                    -14.93 pts *  n=12   (small group, read with care)
+
+Device Type
+   Mobile                              -1.97 pts *  n=7173
+   Tablet                              -3.39 pts    n=181
+
+Age
+   45-54                               -0.34 pts    n=1379
+   25-34                               -1.26 pts    n=2527
+   Over 55                             -1.98 pts    n=772
+   18-24                               -2.40 pts *  n=913
+   Not specified                       -3.15 pts    n=380
+   Under 18                            -7.99 pts *  n=592
+
+* = significant at 5% using robust (HC3) standard errors
+
+HOW GOOD IS IT? (validation set, 20% hold-out)
+   Overall click rate          : 12.3%
+   R-squared (all data)        : 0.018   -> explains very little of WHO clicks
+   RMSE  model vs. mean-only   : 0.3265 vs 0.3286
+   ROC-AUC                     : 0.601   -> but ranks ads better than chance (0.5)
+   5-fold CV ROC-AUC           : 0.600 +/- 0.015
+   Top 10% of ads by score     : 11.9% click rate (0.96x the average)
+   Bottom 10% of ads by score  : 3.1% click rate (0.25x the average)
+   Out-of-range predictions    : 0.9% below 0, 0.0% above 1
+
+READ IT AS: a scorecard for prioritising budget tests, not a sales forecast.

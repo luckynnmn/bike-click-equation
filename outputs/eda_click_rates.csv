@@ -1,0 +1,42 @@
+variable,level,ads,click_rate
+Targeting Category,Alternative queries,261,6.9
+Targeting Category,Broad queries,195,5.6
+Targeting Category,Narrow queries,1610,9.7
+Targeting Category,Not specified,816,3.1
+Targeting Category,Queries mentioning competitors,301,7.6
+Targeting Category,Related queries,12,0.0
+Targeting Category,Target queries,6466,14.8
+Age,18-24,913,11.7
+Age,25-34,2527,12.7
+Age,35-44,3098,13.6
+Age,45-54,1379,12.8
+Age,Not specified,380,11.3
+Age,Over 55,772,11.1
+Age,Under 18,592,5.6
+Device Type,Desktop,2307,13.9
+Device Type,Mobile,7173,11.8
+Device Type,Tablet,181,10.5
+Group,Bike +for years/year,184,15.8
+Group,Bike Angarsk,587,17.0
+Group,Bike Bratsk,306,16.7
+Group,Bike Buy,1750,10.6
+Group,Bike Buy / Price,500,9.6
+Group,Bike Catalog,644,12.1
+Group,Bike Favorit,63,6.3
+Group,Bike Folding,115,13.9
+Group,Bike For Children,34,2.9
+Group,Bike For Girls,41,12.2
+Group,Bike GEO,95,7.4
+Group,Bike Irkutsk,1400,11.7
+Group,Bike Kids,281,25.6
+Group,Bike Large,142,11.3
+Group,Bike Mountain,89,11.2
+Group,Bike New,27,7.4
+Group,Bike Novatrack,48,14.6
+Group,Bike Online,134,8.2
+Group,Bike Shop,1140,11.4
+Group,Bike Stels,1039,11.3
+Group,Bike Stinger,275,15.6
+Group,Bike Teen,503,13.3
+Group,Bike Tricycle,200,8.0
+Group,Bike Women’s,64,12.5

@@ -1,0 +1,82 @@
+CLICK EQUATION (full model)  -  Linear Probability Model, Normal Equation
+==============================================================================
+P(click) = intercept + sum of the adjustments that apply to the ad
+
+Baseline ad  ->  Targeting Category: Target queries, Device Type: Desktop, Age: 35-44, Format: Graphic, Gender: Male, Brand Mentions: Not specified, Purchasing Power Level: Other, Group: Bike Buy
+Intercept     =   18.25%   (predicted click chance of the baseline ad)
+
+Targeting Category
+   Alternative queries                 -2.26 pts    n=261
+   Narrow queries                      -5.31 pts *  n=1610
+   Queries mentioning competitors      -7.38 pts *  n=301
+   Broad queries                      -10.07 pts *  n=195
+   Not specified                      -10.86 pts *  n=816
+   Related queries                    -13.29 pts *  n=12   (small group, read with care)
+
+Device Type
+   Tablet                              -8.13 pts *  n=181
+   Mobile                              -8.25 pts *  n=7173
+
+Age
+   45-54                               -0.22 pts    n=1379
+   25-34                               -0.97 pts    n=2527
+   Over 55                             -2.32 pts    n=772
+   Not specified                       -2.34 pts    n=380
+   18-24                               -2.64 pts *  n=913
+   Under 18                            -8.53 pts *  n=592
+
+Format
+   Text                                +6.54 pts *  n=6809
+
+Gender
+   Female                              -2.35 pts *  n=3315
+   Not specified                       -6.09 pts *  n=219
+
+Brand Mentions
+   With your brand mention             +7.80 pts    n=57   (small group, read with care)
+   No mention of your brand            -0.27 pts    n=4097
+   With competitor brand mentions      -6.75 pts *  n=414
+
+Purchasing Power Level
+   6-10%                               -4.76 pts *  n=435
+   2-5%                                -6.01 pts *  n=428
+   1%                                 -11.94 pts *  n=50   (small group, read with care)
+
+Group
+   Bike Kids                          +12.72 pts *  n=281
+   Bike Angarsk                        +5.91 pts *  n=587
+   Bike +for years/year                +4.38 pts    n=184
+   Bike Bratsk                         +4.30 pts    n=306
+   Bike Stinger                        +3.52 pts    n=275
+   Bike Folding                        +2.94 pts    n=115
+   Bike For Girls                      +2.94 pts    n=41   (small group, read with care)
+   Bike Women’s                        +2.21 pts    n=64   (small group, read with care)
+   Bike Irkutsk                        +1.86 pts    n=1400
+   Bike Buy / Price                    +1.28 pts    n=500
+   Bike Novatrack                      +1.27 pts    n=48   (small group, read with care)
+   Bike Shop                           +1.08 pts    n=1140
+   Bike Teen                           +0.90 pts    n=503
+   Bike Stels                          -0.31 pts    n=1039
+   Bike Mountain                       -1.28 pts    n=89   (small group, read with care)
+   Bike Catalog                        -1.84 pts    n=644
+   Bike Large                          -2.02 pts    n=142
+   Bike GEO                            -2.03 pts    n=95   (small group, read with care)
+   Bike Online                         -2.82 pts    n=134
+   Bike Tricycle                       -3.99 pts    n=200
+   Bike New                            -4.72 pts    n=27   (small group, read with care)
+   Bike For Children                   -5.54 pts    n=34   (small group, read with care)
+   Bike Favorit                        -6.75 pts *  n=63   (small group, read with care)
+
+* = significant at 5% using robust (HC3) standard errors
+
+HOW GOOD IS IT? (validation set, 20% hold-out)
+   Overall click rate          : 12.3%
+   R-squared (all data)        : 0.033   -> explains very little of WHO clicks
+   RMSE  model vs. mean-only   : 0.3247 vs 0.3286
+   ROC-AUC                     : 0.631   -> but ranks ads better than chance (0.5)
+   5-fold CV ROC-AUC           : 0.636 +/- 0.019
+   Top 10% of ads by score     : 21.6% click rate (1.76x the average)
+   Bottom 10% of ads by score  : 3.1% click rate (0.25x the average)
+   Out-of-range predictions    : 3.2% below 0, 0.0% above 1
+
+READ IT AS: a scorecard for prioritising budget tests, not a sales forecast.
